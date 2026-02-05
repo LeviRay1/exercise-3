@@ -11,7 +11,7 @@ public class Main{
     }
     static double getFahr(){
         System.out.println("What is the fahrenheit? ");
-        return input.nextInt();
+        return input.nextDouble();
     }
     static double conversion(double f){
         return (f - 32.0) * 5.0/9.0;
